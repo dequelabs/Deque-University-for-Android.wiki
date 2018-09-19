@@ -13,3 +13,5 @@ Once a USB connection to your device has been established, click the install but
 
 ### Launch the Service
 Navigate to Settings > Accessibility > Worldspace Attest. Turn on the service, and be sure to accept the media projection! If you do not, Attest will not take screenshots.
+
+That's about it. Now you can use any of the powerful analysis and debugging tools available. Check out the Runtime Analysis, Accessibility XML Traversal, and Testing API!
