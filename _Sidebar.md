@@ -12,4 +12,4 @@
 * [Accessibility XML Traversal](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
 * [Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Testing-API)
 
-#### [Get Desktop Client]
+#### [Get Desktop Client](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client)
