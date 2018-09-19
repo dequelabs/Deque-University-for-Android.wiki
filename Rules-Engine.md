@@ -4,6 +4,18 @@ Attest for Android comes along with Deque's state of the art Rules Engine. As wi
 * WCAG Accessibility Compliance
 * Straightforward remediation advice
 
+## Rules
+| Rule Name      | Accessibility Tool | Success Criteria | App Version |
+|----------------|--------------------|------------------|-------------|
+| [Active Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#active-views---critical---wcag-20-412)   | All                | WCAG 4.1.2       | 1.1         |
+| [Color Contrast](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#color-contrast---serious---wcag-20-143) | All                | WCAG 1.4.3       | 1.1         |
+| [Edit Text](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#edit-text---minor---best-practice)      | TalkBack           | Best Practice    | 1.1         |
+| [Image Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#image-views---critical---wcag-111)    | TalkBack           | WCAG 1.1.1       | 1.1         |
+| [Informative Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#informative-views---critical---platform-violation) | TalkBack        | Platform Violation| 1.1         |
+| [Labels](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#labels---critical---platform-violation)         | TalkBack           | Platform Violation| 1.1         |
+|[Nested Active Elements](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#nested-active-elements---critical---wcag-20-211)          | Switch Control | WCAG 2.1.1  | 1.1         |
+| [Touch Target Size](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#touch-target-size---serious---platform-violation) | All           | Platform Violation      | 1.1         |
+
 Below are descriptions, success, and failure criteria of our rules, titled as _Rule - Impact - Success Criteria_ 
 
 ## Active Views - Critical - WCAG 2.0, 4.1.2
@@ -24,20 +36,19 @@ Elements containing text must have sufficient color contrast between text and ba
 ### Passing Case(s):
 - View has color contrast ratio that is greater than 4.5 (passes for all text sizes)
 
-## Labels - Critical - Platform Violation
-Views that do not have an accessible name must have an associated visible label.
-### Failing Case(s):
-- View does not have an associated label, either with android:text or android:labelFor
-### Passing Case(s):
-- View has an associated visible label using android:text
-- View has an associated visible label using android:labelFor
-
 ## Edit Text - Minor - Best Practice
 The entered text and the purpose of the edit text views is available to screen readers. An edit text missing a content description is a minor violation as it is generally accessible, given the view has an associated and visible label.
 ### Failing Case(s):
 - View has a content description.  This can cause confusion for a screen reader user as the content description will disappear. 
 ### Passing Case(s):
 - View has omitted a content description
+
+## Image Views - Critical - WCAG 1.1.1
+ImageViews must have an informative contentDescription attribute or be wrapped within a layout that accessibly presents the same information as the image itself.
+### Failing Case(s):
+-
+### Passing Case(s):
+- 
 
 ## Informative Views - Critical - Platform Violation
 - Views that have speakable text must be able to be focused by assistive technologies.
@@ -46,6 +57,14 @@ The entered text and the purpose of the edit text views is available to screen r
 ### Passing Case(s):
 - View is focusable
 - View has a parent that is focusable
+
+## Labels - Critical - Platform Violation
+Views that do not have an accessible name must have an associated visible label.
+### Failing Case(s):
+- View does not have an associated label, either with android:text or android:labelFor
+### Passing Case(s):
+- View has an associated visible label using android:text
+- View has an associated visible label using android:labelFor
 
 ## Nested Active Elements - Critical - WCAG 2.0, 2.1.1
 All active elements must be individually focusable.  Otherwise, users will not be able to properly interact with them.
