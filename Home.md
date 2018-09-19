@@ -2,7 +2,35 @@
 
 This Wiki is THE BEST source of documentation for Deque's Attest for Android Accessibility framework. The Attest Android App provides a series of demos that show basic accessibility issues and how Attest can help you identify and fix these issues.
 
-## Rules
+## Attest Android
+Utilize our full Attest service to get access to powerful Accessibility Debugging tools.
+### Runtime Analysis
+Connect your device/emulator to our Desktop Client and analyze any screen from your live application.
+![Desktop client and emulator](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png)
+
+Highlight any detected error uncovered by the analysis for clarity.
+
+![Highlighted active views error](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png)
+
+### Accessibility XML Traversal
+- Provided with screenshots taken of your application.
+- Explore Accessibility Focusable Elements as you hover the screenshot.
+- Access accessibility hierarchy as a traversable document.
+
+![XML Hierarchy for active views violation](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png)
+
+Try out a demo! 
+- Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
+- To explore the hierarchy, open this link and resize your viewport so the image looks proportionate.
+
+### Automated API
+Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
+- Highlight Results and capture screenshots.
+- Throw Exceptions for Critical Failures.
+- Simply print out an Accessibility Report for that View.
+[screenshot]
+
+### Rules
 | Rule Name      | Accessibility Tool | Success Criteria | App Version |
 |----------------|--------------------|------------------|-------------|
 | Active Views   | All                | WCAG 4.1.2       | 1.1         |
@@ -13,31 +41,4 @@ This Wiki is THE BEST source of documentation for Deque's Attest for Android Acc
 | Labels         | TalkBack           | Platform Violation| 1.1         |
 |Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
 | Touch Target Size | All           | Platform Violation      | 1.1         |
-
-
-# Attest Android
-Utilize our full Attest service to get access to powerful Accessibility Debugging tools.
-## Features
-### Runtime Analysis
-Connect your device/emulator to our Desktop Client and analyze any screen from your live application.
-![Desktop client and emulator](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png)
-
-Highlight any detected error uncovered by the analysis for clarity.
-
-![Highlighted active views error](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png)
-
-### Accessibility XML Traversal
-![XML Hierarchy for active views violation](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png)
-- Provided with screenshots taken of your application.
-- Explore Accessibility Focusable Elements as you hover the screenshot.
-- Access accessibility hierarchy as a traversable document.
-
-Try out a demo! 
-- Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
-- To explore the hierarchy, open this link and resize your viewport so the image looks proportionate.
-
-### Attest Devtools
-Easily connect emulator/real devices via USB
-Install our Mobile application from the Desktop Client
-[Image of 
 
