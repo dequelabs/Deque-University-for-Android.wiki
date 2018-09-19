@@ -2,8 +2,9 @@
 
 This Wiki is THE BEST source of documentation for Deque's Attest for Android Accessibility framework. The Attest Android App provides a series of demos that show basic accessibility issues and how Attest can help you identify and fix these issues.
 
-## Features
 Utilize our full Attest service to get access to powerful Accessibility Debugging tools.
+
+## Features
 ### Error Highlighting
 - Scan 
 
@@ -24,5 +25,16 @@ Install our Mobile application from the Desktop Client
 
 ## Process
 ### Rules
+| Rule Name      | Accessibility Tool | Success Criteria | App Version |
+|----------------|--------------------|------------------|-------------|
+| Active Views   | All                | WCAG 4.1.2       | 1.1         |
+| Color Contrast | All                | WCAG 1.4.3       | 1.1         |
+| Edit Text      | TalkBack           | Best Practice    | 1.1         |
+| Image Views    | TalkBack           | WCAG 1.1.1       | 1.1         |
+| Informative Views | TalkBack        | Platform Violation| 1.1         |
+| Labels         | TalkBack           | Platform Violation| 1.1         |
+|Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
+| Touch Target Size | All           | Platform Violation      | 1.1         |
+
 
 ### Client installation
