@@ -4,10 +4,10 @@
 
 #### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki)
 * [What is Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/What-is-Attest-Android)
-* [Getting Started]()
+* [Getting Started]
 * [Rules Engine](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine)
-* [Alternatives to Attest]()
+* [Alternatives to Attest]
 #### Features
-* [Runtime Analysis]()
-* [Accessibility XML Traversal]()
-* [Automated API]()
+* [Runtime Analysis]
+* [Accessibility XML Traversal]
+* [Automated API]
