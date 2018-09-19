@@ -23,7 +23,6 @@ Easily connect emulator/real devices via USB
 No need to “scan for devices”
 Install our Mobile application from the Desktop Client
 
-## Process
 ### Rules
 | Rule Name      | Accessibility Tool | Success Criteria | App Version |
 |----------------|--------------------|------------------|-------------|
