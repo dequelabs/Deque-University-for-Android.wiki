@@ -5,11 +5,16 @@ This Wiki is THE BEST source of documentation for Deque's Attest for Android Acc
 Utilize our full Attest service to get access to powerful Accessibility Debugging tools.
 
 ## Features
-### Error Highlighting
-- Scan 
+### Runtime Analysis
+Connect your device/emulator to our Desktop Client and analyze any screen from your live application.
+![Desktop client and emulator](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png)
+
+Highlight any detected error uncovered by the analysis for clarity.
+
+![Highlighted active views error](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png)
 
 ### Accessibility XML Traversal
-[SCREENSHOT]
+![XML Hierarchy for active views violation](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png)
 - Provided with screenshots taken of your application.
 - Explore Accessibility Focusable Elements as you hover the screenshot.
 - Access accessibility hierarchy as a traversable document.
