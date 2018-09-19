@@ -6,11 +6,15 @@ Attest is an Desktop Application packaged with an Android Accessibility Service 
 
 Using Attest Android is a streamlined process with our desktop client.
 
+[That information]
+
 <p align="center">
     <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/72ff1177/docs/images/desktop_to_service_communication.png" width="50%" alt="Desktop to Service communication diagram" />
 </p>
 
 Integrating our rules engine into your automated testing is straight-forward with our API.
+
+[That information]
 
 <p align="center">
    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/72ff1177/docs/images/attest_api_abstract.png" width="50%" alt="Diagram of Attest API" />
