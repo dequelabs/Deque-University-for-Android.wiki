@@ -6,18 +6,23 @@ This Wiki is THE BEST source of documentation for Deque's Attest for Android Acc
 Utilize our full Attest service to get access to powerful Accessibility Debugging tools.
 ### Runtime Analysis
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application.
-![Desktop client and emulator](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png)
+<p align="center">
+    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png" width="90%" alt="Desktop client and emulator" />
+</p>
 
 - Highlight any detected error uncovered by the analysis for clarity.
-
-![Highlighted active views error](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png)
+<p align="center">
+    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png" width="70%" alt="Highlighted active views error" />
+</p>
 
 ### Accessibility XML Traversal
 - Provided with screenshots taken of your application.
 - Explore Accessibility Focusable Elements as you hover the screenshot.
 - Access accessibility hierarchy as a traversable document.
 
-![XML Hierarchy for active views violation](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png)
+<p align="center">
+    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png" width="90%" alt="XML Hierarchy for active views violation" />
+</p>
 
 Try out a demo! 
 - Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
