@@ -6,4 +6,8 @@ Attest is an Desktop Application packaged with an Android Accessibility Service 
 
 Using Attest Android is a streamlined process with our desktop client.
 
+[That information]
+
 Integrating our rules engine into your automated testing is straight-forward with our API.
+
+[That information]
