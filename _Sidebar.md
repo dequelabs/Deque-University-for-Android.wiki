@@ -5,7 +5,7 @@
 #### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki)
 * [What is Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/What-is-Attest-Android)
 * [Getting Started]()
-* [Rules Engine]()
+* [Rules Engine](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine)
 * [Alternatives to Attest]()
 #### Features
 * [Runtime Analysis]()
