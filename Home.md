@@ -15,7 +15,7 @@ Utilize our full Attest service to get access to powerful Accessibility Debuggin
 - Access accessibility hierarchy as a traversable document.
 
 Try out a demo! 
-- Open your developer tools (Cmd + Option + I)
+- Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
 - To explore the hierarchy, open this link and resize your viewport so the image looks proportionate.
 
 ### Updated Attest Devtools
