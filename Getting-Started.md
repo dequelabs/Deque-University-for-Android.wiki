@@ -3,7 +3,7 @@
 # Installation Steps
 ## Desktop Client
 
-In order to use the Attest Service on your emulator/device, you first need to launch the Desktop Client from your installer. (Don't have the Desktop Client? You can start here!)
+In order to use the Attest Service on your emulator/device, you first need to launch the Desktop Client from your installer. (Don't have the Desktop Client? [You can start here!](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client))
 
 ### Connect to your Device
 Enable USB Debugging on your device. Currently, you will need to reapply this permission each time you restart the client.
