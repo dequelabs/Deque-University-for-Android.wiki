@@ -18,10 +18,10 @@ Try out a demo!
 - Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
 - To explore the hierarchy, open this link and resize your viewport so the image looks proportionate.
 
-### Updated Attest Devtools
+### Attest Devtools
 Easily connect emulator/real devices via USB
-No need to “scan for devices”
 Install our Mobile application from the Desktop Client
+[Image of 
 
 ### Rules
 | Rule Name      | Accessibility Tool | Success Criteria | App Version |
@@ -35,5 +35,3 @@ Install our Mobile application from the Desktop Client
 |Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
 | Touch Target Size | All           | Platform Violation      | 1.1         |
 
-
-### Client installation
