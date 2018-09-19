@@ -39,12 +39,11 @@ Utilize our automated testing API to get accessibility results from your UI Test
 ### Rules
 | Rule Name      | Accessibility Tool | Success Criteria | App Version |
 |----------------|--------------------|------------------|-------------|
-| Active Views   | All                | WCAG 4.1.2       | 1.1         |
-| Color Contrast | All                | WCAG 1.4.3       | 1.1         |
-| Edit Text      | TalkBack           | Best Practice    | 1.1         |
-| Image Views    | TalkBack           | WCAG 1.1.1       | 1.1         |
-| Informative Views | TalkBack        | Platform Violation| 1.1         |
-| Labels         | TalkBack           | Platform Violation| 1.1         |
-|Nested Active Elements| Switch Control| WCAG 2.1.1       | 1.1         |
-| Touch Target Size | All           | Platform Violation      | 1.1         |
-
+| [Active Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#active-views---critical---wcag-20-412)   | All                | WCAG 4.1.2       | 1.1         |
+| [Color Contrast](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#color-contrast---serious---wcag-20-143) | All                | WCAG 1.4.3       | 1.1         |
+| [Edit Text](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#edit-text---minor---best-practice)      | TalkBack           | Best Practice    | 1.1         |
+| [Image Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#image-views---critical---wcag-111)    | TalkBack           | WCAG 1.1.1       | 1.1         |
+| [Informative Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#informative-views---critical---platform-violation) | TalkBack        | Platform Violation| 1.1         |
+| [Labels](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#labels---critical---platform-violation)         | TalkBack           | Platform Violation| 1.1         |
+|[Nested Active Elements](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#nested-active-elements---critical---wcag-20-211)          | Switch Control | WCAG 2.1.1  | 1.1         |
+| [Touch Target Size](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/_edit#touch-target-size---serious---platform-violation) | All           | Platform Violation      | 1.1         |
