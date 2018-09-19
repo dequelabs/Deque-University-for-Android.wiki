@@ -9,5 +9,5 @@
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
 #### Features
 * [Runtime Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
-* [Accessibility XML Traversal]
+* [Accessibility XML Traversal](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
 * [Testing API]
