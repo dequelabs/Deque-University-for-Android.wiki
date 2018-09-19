@@ -3,7 +3,7 @@
 </p>
 
 #### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki)
-* [What is Attest Android]()
+* [What is Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/What-is-Attest-Android)
 * [Getting Started]()
 * [Rules Engine]()
 * [Alternatives to Attest]()
