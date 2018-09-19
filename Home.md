@@ -8,7 +8,7 @@ Utilize our full Attest service to get access to powerful Accessibility Debuggin
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application.
 ![Desktop client and emulator](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png)
 
-Highlight any detected error uncovered by the analysis for clarity.
+- Highlight any detected error uncovered by the analysis for clarity.
 
 ![Highlighted active views error](https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png)
 
@@ -28,6 +28,7 @@ Utilize our automated testing API to get accessibility results from your UI Test
 - Highlight Results and capture screenshots.
 - Throw Exceptions for Critical Failures.
 - Simply print out an Accessibility Report for that View.
+
 [screenshot]
 
 ### Rules
