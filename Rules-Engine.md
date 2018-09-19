@@ -16,6 +16,8 @@ Attest for Android comes along with Deque's state of the art Rules Engine. As wi
 |[Nested Active Elements](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#nested-active-elements---critical---wcag-20-211)          | Switch Control | WCAG 2.1.1  | 1.1         |
 | [Touch Target Size](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#touch-target-size---serious---platform-violation) | All           | Platform Violation      | 1.1         |
 
+## Details
+
 Below are descriptions, success, and failure criteria of our rules, titled as _Rule - Impact - Success Criteria_ 
 
 ## Active Views - Critical - WCAG 2.0, 4.1.2
