@@ -48,9 +48,10 @@ The entered text and the purpose of the edit text views is available to screen r
 ### Image Views - Critical - WCAG 1.1.1
 ImageViews must have an informative contentDescription attribute or be wrapped within a layout that accessibly presents the same information as the image itself.
 #### Failing Case(s):
--
+- Image does not have a content description
 #### Passing Case(s):
-- 
+- Image has a content description
+- Image has an accessible parent that presents speakable text for the image
 
 ### Informative Views - Critical - Platform Violation
 - Views that have speakable text must be able to be focused by assistive technologies.
@@ -71,9 +72,11 @@ Views that do not have an accessible name must have an associated visible label.
 ### Nested Active Elements - Critical - WCAG 2.0, 2.1.1
 All active elements must be individually focusable.  Otherwise, users will not be able to properly interact with them.
 #### Failing Case(s):
-- 
+- A parent view is focusable and contains an active child element (MINOR VIOLATION)
+- A parent view is focusable and contains more than one active child element (MINOR VIOLATION)
+- A parent view that is focusable and clickable contains more than one active child element (CRITICAL VIOLATION) 
 #### Passing Case(s):
-- 
+- Element is wrapped in an active parent with its own speakable text
 
 ### Touch Target Size - Serious - Platform Violation
 Active elements must be at least a minimum size in square density pixels.
