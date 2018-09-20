@@ -1,5 +1,7 @@
 <p align="center">
+  <a href = "https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png">
   <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="40%" alt="Attest Logo">
+</a>
 </p>
 
 #### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki)
