@@ -7,7 +7,9 @@ Utilize our full Attest service to get access to powerful Accessibility Debuggin
 ### Runtime Analysis
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application.
 <p align="center">
+<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png">
     <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png" width="90%" alt="Desktop client and emulator" />
+</a>
 </p>
 
 - Highlight any detected error uncovered by the analysis for clarity.
