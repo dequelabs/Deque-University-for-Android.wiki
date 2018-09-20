@@ -6,7 +6,10 @@ Attest is an Desktop Application packaged with an Android Accessibility Service 
 
 Using Attest Android is a streamlined process with our desktop client.
 
-* Download Attest Android Desktop Client from agora 
+* Download Attest Android Desktop Client
+* Download Attest Android Demo App to your device/emulator from Desktop Client with one click
+* Start Worldspace Attest Accessibility Service on your device/emulator
+* Click `Analyze` button in Desktop Client to analyze the current screen and create a report
 
 <p align="center">
     <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/72ff1177/docs/images/desktop_to_service_communication.png" width="50%" alt="Desktop to Service communication diagram" />
