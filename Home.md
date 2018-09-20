@@ -12,7 +12,9 @@ Connect your device/emulator to our Desktop Client and analyze any screen from y
 
 - Highlight any detected error uncovered by the analysis for clarity.
 <p align="center">
+<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png">
     <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png" width="70%" alt="Highlighted active views error" />
+</a>
 </p>
 
 ### Accessibility XML Traversal
@@ -21,7 +23,9 @@ Connect your device/emulator to our Desktop Client and analyze any screen from y
 - Access accessibility hierarchy as a traversable document.
 
 <p align="center">
+<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png">
     <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png" width="90%" alt="XML Hierarchy for active views violation" />
+</a>
 </p>
 
 Try out a demo! 
