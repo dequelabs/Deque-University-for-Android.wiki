@@ -26,7 +26,7 @@ Connect your device/emulator to our Desktop Client and analyze any screen from y
 
 Try out a demo! 
 - Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
-- To explore the hierarchy, open this link and resize your viewport so the image looks proportionate.
+- To explore the hierarchy, [INSERT LINK] open this link and resize your viewport so the image looks proportionate.
 
 ### Automated API
 Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
