@@ -8,7 +8,7 @@ Using Attest Android is a streamlined process with our desktop client.
 
 * Download Attest Android Desktop Client
 * Download Attest Android Demo App to your device/emulator from Desktop Client with one click
-* Start Worldspace Attest Accessibility Service on your device/emulator
+* Start Worldspace Attest Accessibility Service (`Settings -> Accessibility -> Worldspace Attest`) on your device/emulator 
 * Click `Analyze` button in Desktop Client to analyze the current screen and create a report
 
 <p align="center">
