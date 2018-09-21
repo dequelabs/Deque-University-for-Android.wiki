@@ -7,14 +7,14 @@ Attest for Android comes along with Deque's state of the art Rules Engine. As wi
 ## Rules
 | Rule Name      | Accessibility Tool | Success Criteria | App Version |
 |----------------|--------------------|------------------|-------------|
-| [Active Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#active-views---critical---wcag-20-412)   | All                | WCAG 4.1.2       | 1.1         |
-| [Color Contrast](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#color-contrast---serious---wcag-20-143) | All                | WCAG 1.4.3       | 1.1         |
-| [Edit Text](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#edit-text---minor---best-practice)      | TalkBack           | Best Practice    | 1.1         |
-| [Image Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#image-views---critical---wcag-111)    | TalkBack           | WCAG 1.1.1       | 1.1         |
-| [Informative Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#informative-views---critical---platform-violation) | TalkBack        | Platform Violation| 1.1         |
-| [Labels](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#labels---critical---platform-violation)         | TalkBack           | Platform Violation| 1.1         |
-|[Nested Active Elements](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#nested-active-elements---critical---wcag-20-211)          | Switch Control | WCAG 2.1.1  | 1.1         |
-| [Touch Target Size](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine/#touch-target-size---serious---platform-violation) | All           | Platform Violation      | 1.1         |
+| [Active Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#active-views---critical---wcag-20-412)   | All                | WCAG 4.1.2       | 1.1         |
+| [Color Contrast](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#color-contrast---serious---wcag-20-143) | All                | WCAG 1.4.3       | 1.1         |
+| [Edit Text](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#edit-text---minor---best-practice)      | TalkBack           | Best Practice    | 1.1         |
+| [Image Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#image-views---critical---wcag-111)    | TalkBack           | WCAG 1.1.1       | 1.1         |
+| [Informative Views](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#informative-views---critical---platform-violation) | TalkBack        | Platform Violation| 1.1         |
+| [Labels](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#labels---critical---platform-violation)         | TalkBack           | Platform Violation| 1.1         |
+|[Nested Active Elements](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#nested-active-elements---critical---wcag-20-211)          | Switch Control | WCAG 2.1.1  | 1.1         |
+| [Touch Target Size](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine#touch-target-size---serious---platform-violation) | All           | Platform Violation      | 1.1         |
 
 ## Details
 
