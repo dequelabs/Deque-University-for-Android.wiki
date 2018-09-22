@@ -19,6 +19,5 @@
   * Simple UI Test
   * Ignore Violations
   * Custom Rules
-  * 3rd Party Frameworks
 
 #### [Get Desktop Client](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client)
