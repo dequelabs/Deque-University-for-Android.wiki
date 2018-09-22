@@ -1,4 +1,4 @@
-Analyze your application at run time to avoid missing accessibility problems caused by complex code interactions. Attaching our HTTP Service to debug builds of your application provides access to some powerful debugging and accessibility analysis tools, that help you debug the run time state of your application. You get access to:
+Utilize the Attest Android Desktop Client to analyze your application at run time. Avoid missing accessibility problems caused by complex code interactions. Installing our Android analysis service through the Desktop Client will help you debug the runtime state of your application. You get access to:
 
 - Accessibility Analysis of your current view.
 - Screenshots with XML Hierarchy for debugging.
