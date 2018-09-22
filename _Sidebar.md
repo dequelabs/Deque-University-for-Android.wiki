@@ -10,8 +10,15 @@
 * [Rules Engine](https://github.com/dequelabs/Deque-University-for-Android/wiki/Rules-Engine)
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
 #### Features
-* [Runtime Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
-* [Accessibility XML Traversal](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
-* [Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Testing-API)
+* [Manual Testing Client]()
+  * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
+  * [Interactive Screenshots](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
+  * Results as JSON
+* [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Testing-API)
+  * Simple Unit Test
+  * Simple UI Test
+  * Ignore Violations
+  * Custom Rules
+  * 3rd Party Frameworks
 
 #### [Get Desktop Client](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client)
