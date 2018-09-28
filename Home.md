@@ -1,6 +1,14 @@
-# Attest Android Framework Documentation
+# Attest for Android Accessibility Suite
 
-This Wiki is THE BEST source of documentation for Deque's Attest for Android Accessibility framework. The Attest Android App provides a series of demos that show basic accessibility issues and how Attest can help you identify and fix these issues.
+Attest for Android is Deque's Accessibility tool suite for the Android Mobile Development Platform.
+
+Attest for Android is available both as an Accessibility Service that can be utilized by your **QA/Accessibility Team** to **find and debug** Accessibility Issues OR as an automated library that can be utilized by your **Development Team** to support **Accessibility Analysis** as a foundation of your **Development Processes**.
+
+<p align="center">
+<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/docs/docs/images/code_example_simple_test.png">
+  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/docs/docs/images/code_example_simple_test.png" width="600" alt="Screenshot of an example Code test.">
+</a>
+</p>
 
 ### We're Here to Help
 
