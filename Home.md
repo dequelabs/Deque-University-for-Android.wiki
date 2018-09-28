@@ -2,7 +2,7 @@
 
 Attest for Android is Deque's Accessibility tool suite for the Android Mobile Development Platform.
 
-Attest for Android is available both as an Accessibility Service that can be utilized by your **QA/Accessibility Team** to **find and debug** Accessibility Issues OR as an automated library that can be utilized by your **Development Team** to support **Accessibility Analysis** as a foundation of your **Development Processes**.
+**Attest for Android** is an **Accessibility Service** that can be used by your **QA/Accessibility Team** to find and debug **Accessibility Issues**. It is also an **android library** that be integrated by your **Development Team** to support **Accessibility Analysis** as a foundation of your **Development Processes**.
 
 <p align="center">
 <a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/docs/docs/images/code_example_simple_test.png">
