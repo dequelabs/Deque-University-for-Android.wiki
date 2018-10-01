@@ -20,7 +20,7 @@ It can also be used, along with the **Attest for Android Desktop Client** and **
 
 If you have problems getting started with this project, please post an issue to this repository!
 
-## Runtime Accessibility Analysis
+## Sade Development Resources with Runtime Analysis
 
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application. Highlight any detected error uncovered by the analysis for clarity. The highlight occurs in the Screenshot on the Desktop Client, so once you do an analysis, you don't need to remain connected to your device to explore your results.
 
@@ -45,7 +45,7 @@ Try out a demo!
 - Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
 - To explore the hierarchy, [INSERT LINK] open this link and resize your viewport so the image looks proportionate.
 
-## Use our Automated API to add Accessibility to your Continuous Integration Process
+## Manage Risk by Adding Accessibility to your CD Process
 Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
 - Throw Exceptions for Critical Failures.
 - Simply print out an Accessibility Report for that View.
