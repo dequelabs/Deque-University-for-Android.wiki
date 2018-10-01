@@ -20,7 +20,7 @@ It can also be used, along with the **Attest for Android Desktop Client** and **
 
 If you have problems getting started with this project, please post an issue to this repository!
 
-## Sade Development Resources with Runtime Analysis
+## Save Development Resources with Runtime Analysis
 
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application. Highlight any detected error uncovered by the analysis for clarity. The highlight occurs in the Screenshot on the Desktop Client, so once you do an analysis, you don't need to remain connected to your device to explore your results.
 
@@ -31,9 +31,12 @@ Connect your device/emulator to our Desktop Client and analyze any screen from y
 </p>
 
 ## Collaborate with Screenshots that Include View Information
-- Provided with screenshots taken of your application.
+
+Capture screenshots along with Accessibility View Hierarchy. 
+
 - Explore Accessibility Focusable Elements as you hover the screenshot.
 - Access accessibility hierarchy as a traversable document.
+- Share these screenshots as easy as saving HTML in your Browser!
 
 <p align="center">
 <a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png">
