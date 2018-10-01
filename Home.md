@@ -5,7 +5,7 @@ This Wiki serves as documentation for both
 
 We will use this page to communicate updates and coming releases to either product.
 
-### New: Ask Us for Android Accessibility Help using GitHub Issues
+### New: Ask Us for Android Accessibility Help Using GitHub Issues
 
 We have added some Issue Templates to this Repository. You can use these to ask us about Accessibility functionality of the Android Operating System, how to implement complex Android Controls, generic accessibility API questions... ANYTHING that is within the realms of Android Accessibility is fair game. If an issue template fitting your problem doesn't exist, wing it! We will figure it out and label it accordingly. Attest Enterprise Customers: send your engagement manager a link to your Issue and our team will prioritize it accordingly.
 
