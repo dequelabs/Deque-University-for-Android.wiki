@@ -14,13 +14,9 @@ This open source project follows the Git Issues Templating system. If you have a
 - Generic Android accessibility questions
 - The best thing to eat before a day at CSUN
 
-ANYTHING that is within the realms of Android Accessibility is fair game. If an issue template fitting your problem doesn't exist, wing it! We will figure it out and label it accordingly. 
+ANYTHING that is within the realms of Android Accessibility is fair game. If an issue template fitting your problem doesn't exist, wing it! We will figure it out and label it accordingly. **Attest Enterprise Customers** send your engagement manager a link to your Issue and our team will prioritize it accordingly.
 
 Help us build on our community of Android Accessibility Expertise!
-
-**Attest Enterprise Customers:** send your engagement manager a link to your Issue and our team will prioritize it accordingly.
-
-
 
 ### Coming Soon - Attest for Android 1.1
 
