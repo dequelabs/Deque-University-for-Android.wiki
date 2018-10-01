@@ -4,7 +4,7 @@
 </a>
 </p>
 
-#### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki)
+#### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 * [What is Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/What-is-Attest-Android)
 * [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
 * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
