@@ -19,4 +19,4 @@ The next release of our Android Accessibility Tools features
 - Interactive Screenshots embedded with Accessibility Information
 - Trivially share Interactive Screenshots with fellow developers
 
-Details coming soon.
+Details in the next few weeks.
