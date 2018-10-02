@@ -3,17 +3,13 @@ Attest for Android is Deque's Accessibility tool suite for the Android Mobile De
 Attest for Android is an **Automated Accessibility Analysis** library that can be integrated by your Development Team to support accessibility as a foundation of your **Development Processes**.
 
 <p align="center">
-<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/docs/docs/images/code_example_simple_test.png">
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/docs/docs/images/code_example_simple_test.png" width="600" alt="Screenshot of an example Code test.">
-</a>
 </p>
 
 It can also be used, along with the **Attest for Android Desktop Client** and **Accessibility Service**, to analyze your applications at run time by your **QA/Accessibility Teams**.
 
 <p align="center">
-  <a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png">
-    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png" width="90%" alt="Desktop client and emulator" />
-  </a>
+  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/emulator_and_desktop_client.png" width="90%" alt="Desktop client and emulator." />
 </p>
 
 ### We're Here to Help
@@ -25,9 +21,7 @@ If you have problems getting started with this project or even just a question a
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application. Highlight any detected error uncovered by the analysis for clarity. The highlight occurs in the Screenshot on the Desktop Client, so once you do an analysis, you don't need to remain connected to your device to explore your results.
 
 <p align="center">
-<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png">
-    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/2ea2c257/docs/images/error_highlight.png" width="70%" alt="Highlighted active views error" />
-</a>
+  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client.png" width="90%" alt="Desktop client and emulator." />
 </p>
 
 ## Collaborate with Screenshots that Include View Information
@@ -39,9 +33,7 @@ Capture screenshots along with Accessibility View Hierarchy.
 - Share these screenshots as easy as saving HTML in your Browser!
 
 <p align="center">
-<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png">
-    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/8ad9322b/docs/images/xml_hierarchy.png" width="90%" alt="XML Hierarchy for active views violation" />
-</a>
+  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client_with_xml.png" width="90%" alt="Desktop client and emulator." />
 </p>
 
 Try out a demo! 
