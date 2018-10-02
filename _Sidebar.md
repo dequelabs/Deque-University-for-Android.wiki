@@ -10,7 +10,7 @@
 * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
 #### Features
-* [Manual Testing Client](https://github.com/dequelabs/Deque-University-for-Android/wiki/Manual-Testing-Client)
+* [Manual Testing Tools](https://github.com/dequelabs/Deque-University-for-Android/wiki/Manual-Testing-Client)
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
   * [Interactive Screenshots](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
   * Results as JSON
