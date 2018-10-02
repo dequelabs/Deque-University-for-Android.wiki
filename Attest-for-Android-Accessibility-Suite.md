@@ -11,14 +11,14 @@ Attest for Android is an **Automated Accessibility Analysis** library that can b
 It can also be used, along with the **Attest for Android Desktop Client** and **Accessibility Service**, to analyze your applications at run time by your **QA/Accessibility Teams**.
 
 <p align="center">
-<a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png">
+  <a href="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png">
     <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/48096b09/docs/images/desktop_client_and_emulator.png" width="90%" alt="Desktop client and emulator" />
-</a>
+  </a>
 </p>
 
 ### We're Here to Help
 
-If you have problems getting started with this project, please post an issue to this repository!
+If you have problems getting started with this project or even just a question about Mobile Accessibility, please post an issue to this repository!
 
 ## Save Development Resources with Runtime Analysis
 
