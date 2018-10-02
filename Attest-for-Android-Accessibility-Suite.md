@@ -1,4 +1,4 @@
-Attest for Android is Deque's Accessibility tool suite for the Android Mobile Development Platform.
+Deque's Accessibility Tool Suite for the Android Mobile Development Platform.
 
 Attest for Android is an **Automated Accessibility Analysis** library that can be integrated by your Development Team to support accessibility as a foundation of your **Development Processes**.
 
