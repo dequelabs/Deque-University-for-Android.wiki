@@ -4,14 +4,14 @@ When taking an analysis of your device's screen we create a hierarchy of the XML
   <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client_with_xml.png" width="90%" alt="Desktop client and emulator." />
 </p>
 
-### Stop Writing Endless Reproduction Steps in Bug Reports
+## Stop Writing Endless Reproduction Steps in Bug Reports
 
 Save time by exporting all of the information a developer needs to debug Accessibility Behaviors in one file. Attaching this information to a ticket will often be enough information for developers to fix problems. If not, it may be enough information for the Deque Team to Assist you!
 
-### Empower your Developers with the Information they Need to Debug UI Code
+## Empower your Developers with the Information they Need to Debug UI Code
 
 Accessibility on Android is difficult, but having access to the write information with familiar tools makes it easier. Bringing Accessibility Information into the browser makes it easy for your whole team to share expertise, and the ability to share that information and view it in a browser means everyone can contribute, even those without Android Studio installed.
 
-### Understand the Root Causes of Accessibility and UI Layout issues
+## Understand the Root Causes of Accessibility and UI Layout issues
 
 Inspect the accessibility of your application without having to connect to TalkBack. Share the accessibility tree with a central member of your team who has the expertise to understand behaviors. Debug complicated layout issues in your browser.
