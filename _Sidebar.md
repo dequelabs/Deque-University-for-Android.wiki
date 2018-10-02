@@ -6,9 +6,9 @@
 
 #### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 * [What is Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/What-is-Attest-Android)
-* [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
-* [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
-* [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
+  * [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
+  * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
+  * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
 #### Features
 * [Manual Testing Tools](https://github.com/dequelabs/Deque-University-for-Android/wiki/Manual-Testing-Client)
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
