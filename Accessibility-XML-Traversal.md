@@ -8,7 +8,7 @@ When taking an analysis of your device's screen we create a hierarchy of the XML
 
 Save time by exporting all of the information a developer needs to debug Accessibility Behaviors in one file. Attaching this information to a ticket will often be enough information for developers to fix problems. If not, it may be enough information for the Deque Team to Assist you!
 
-## Empower your Developers what they Need to Debug Complex UI Code
+## Empower your Developers with what they Need to Debug UI Code
 
 Accessibility on Android is difficult, but having access to the write information with familiar tools makes it easier. Bringing Accessibility Information into the browser makes it easy for your whole team to share expertise, and the ability to share that information and view it in a browser means everyone can contribute, even those without Android Studio installed.
 
