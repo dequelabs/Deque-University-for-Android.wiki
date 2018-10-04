@@ -1,19 +1,28 @@
-## Dependencies
+The easiest way to take advantage of the features of **Attest for Android** is to utilize the **Desktop Client**. It will walk you through getting connected to the **Accessibility Service** and keep you from having to interact directly with the terminal in order to access the **device**. 
+<p align="center">
+  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/emulator_and_desktop_client.png" width="90%" alt="Desktop client and emulator." />
+</p>
+
+## Getting Started
+
+### Dependencies
 - Firewall that does not block agora.dequecloud.com
-- A laptopr supporting macOS (ask us about support for other platforms!)
+- A laptop supporting macOS (ask us about support for other platforms!)
 
-## 
-## Download the Desktop Client
+### Step 1: Download the Desktop Client
+The easiest way to access the **Desktop Client** is from the **Mac App Store** (link coming soon). If you don't have a mac or are having trouble accessing the App Store contact a **Deque Representative**.
 
-In order to use the Attest Service on your emulator/device, you first need to launch the Desktop Client from your installer. (Don't have the Desktop Client? [You can start here!](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client))
+### Step 2: Connect Your Device via USB
+**Connect your device** via USB to your computer. **Enable USB Debugging** on your device. An alert will pop up asking for permission to connect. You will need to reapply this permission each time you restart the client.
 
-### Connect to your Device
-Enable USB Debugging on your device. Currently, you will need to reapply this permission each time you restart the client.
+### Step 3: Install the Accessibility Service on your Device
+Once a USB connection to your device has been established, click the **install** button to get the service! The demo application is packaged with the service. It must stay installed.
 
-### Install
-Once a USB connection to your device has been established, click the install button to get the service! The demo application is packaged with the service. It must stay installed.
+### Step 4: Launch the Accessibility Service
+On your device navigate to 
 
-### Launch the Service
-Navigate to Settings > Accessibility > Worldspace Attest. Turn on the service, and be sure to accept the media projection! If you do not, Attest will not take screenshots.
+`Settings > Accessibility > Worldspace Attest` 
+
+turn on the service, and be sure to accept **media projection**! If you do not, Attest will not **take screenshots**.
 
 That's about it. Now you can use any of the powerful analysis and debugging tools available. Check out the Runtime Analysis, Accessibility XML Traversal, and Testing API!
