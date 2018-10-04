@@ -7,7 +7,7 @@
 </p>
 
 * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
-* [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
+* [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Alternatives-to-Attest)
 
 #### Documentation
 
