@@ -3,7 +3,7 @@ Below is the obligatory competitive matrix! Seriously though, check out Attest, 
 |                | No False Positives | Runtime Analysis | Share Hierarchy | Automated API |
 |----------------|--------------------|------------------|-----------------|---------------|
 | Attest for Android | Yes                | Yes              | Yes             | Yes           |
-| Accessibility Inspector | No        | Yes              | No              | No            |
+| Google Scanner | No        | Yes              | No              | Yes            |
 | Linting Tools  | No                 | No               | No              | No            |
 
 ### No False Positives
