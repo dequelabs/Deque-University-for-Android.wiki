@@ -1,7 +1,7 @@
 #### [Need Accessibility Help?](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)<p align="center">
   <a href="https://github.com/dequelabs/Deque-University-for-Android">
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/445215d7179f10f3a92cb9dd45919ee88aa6c23a/DequeU/Supporting%20Files/Images.xcassets/AppIcon.appiconset/DequeU_app_icon_152px.png" width="100" alt="Attest Logo">
-  <div><strong>Deque University for Android</strong></div>
+  <br/><strong>Deque University for Android</strong>
   </a>
 </p>
 
