@@ -7,16 +7,17 @@
 </p>
 
 [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
+
 [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
 
 #### Documentation
 
 * [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
-* [Accessibility Testing Tools](https://github.com/dequelabs/Deque-University-for-Android/wiki/Manual-Testing-Client)
-  * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
-  * [Interactive Screenshots](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
-  * [Browser Endpoints](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
-* [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Testing-API)
+* [Desktop Client and Service](https://github.com/dequelabs/Deque-University-for-Android/wiki/Manual-Testing-Client)
+  * [Runtime Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
+  * [Save Screenshots](https://github.com/dequelabs/Deque-University-for-Android/wiki/Save-Screenshots)
+  * [Browser Endpoints](https://github.com/dequelabs/Deque-University-for-Android/wiki/Browser-Endpoints)
+* [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Testing-API)
   * Simple Unit Test
   * Simple UI Test
   * Ignore Violations
