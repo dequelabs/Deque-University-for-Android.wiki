@@ -10,9 +10,9 @@
 * [Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
 <p align="center">
-  <a href="https://github.com/dequelabs/Deque-University-for-iOS/wiki">
+  <a href="https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite">
   <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="100" alt="Attest Logo">
   <br/>
-  <strong>Attest iOS Framework</strong>
+  <strong>Attest for Android</strong>
   </a>
 </p>
