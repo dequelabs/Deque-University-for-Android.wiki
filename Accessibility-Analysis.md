@@ -14,7 +14,7 @@ Assuming you are in the [ready state](https://github.com/dequelabs/Deque-Univers
 
 Press the **Analyze button** on the screen and state you wish to analyze for accessibility. When you wish to run another analysis, press the **Run Again** hyperlink, it will take in the most recent screen.
 
-### TalkBack Highlighting
+## TalkBack Highlighting
 
 To use this feature, **hover over the screenshot** presented on the **Desktop Client**. The green boxes reflect the same boundaries that **TalkBack** will highlight. This is a great time saver for focusability issues and other bugs that can be visually identified.
 
