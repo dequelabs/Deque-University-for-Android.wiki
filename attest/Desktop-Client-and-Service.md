@@ -1,4 +1,4 @@
-Utilize the **Attest Android Desktop Client** to analyze your application at run time. Avoid missing accessibility problems caused by complex code interactions. Installing our Android analysis service through the Desktop Client will help you debug the runtime state of your application. You get access to:
+Utilize the **Attest Android Desktop Client** to analyze your application at run time. Avoid missing accessibility problems caused by complex code interactions. Installing our Android analysis service through the Desktop Client will help you debug the runtime state of your application.
 
 ## Accessibility Analysis of your Current View
 
