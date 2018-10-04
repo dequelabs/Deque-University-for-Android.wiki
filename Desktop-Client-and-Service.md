@@ -5,7 +5,7 @@ Utilize the **Attest Android Desktop Client** to analyze your application at run
 Run our **analysis engine** on the state of your application at **runtime**. Results are highlighted on **screenshots** fetched from the state of your application **when it was analyzed**.
 
 <p align="center">
-  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client.png" width="90%" alt="Desktop client and emulator." />
+  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/emulator_and_desktop_client.png" width="90%" alt="Desktop client and emulator." />
 </p>
 
 ## Screenshots with XML Hierarchy for Debugging
