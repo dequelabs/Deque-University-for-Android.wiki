@@ -1,10 +1,11 @@
+<br/>
 <p align="center">
-  <a href = "https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png">
+  <a href = "https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite">
   <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="40%" alt="Attest Logo">
+  <strong>Attest for Android</strong>
 </a>
 </p>
 
-#### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 * [What is Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/What-is-Attest-Android)
   * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
   * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
