@@ -1,24 +1,18 @@
+<br/>
 <p align="center">
-  <a href = "https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png">
-  <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="40%" alt="Attest Logo">
-</a>
+  <a href="https://github.com/dequelabs/Deque-University-for-iOS/wiki">
+  <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/445215d7179f10f3a92cb9dd45919ee88aa6c23a/DequeU/Supporting%20Files/Images.xcassets/AppIcon.appiconset/DequeU_app_icon_152px.png" width="100" alt="Attest Logo">
+  <br/>
+  <strong>Deque University for iOS</strong>
+  </a>
 </p>
 
-#### [Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
-* [What is Attest Android](https://github.com/dequelabs/Deque-University-for-Android/wiki/What-is-Attest-Android)
-  * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
-  * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Stacking-up-Attest)
-* [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
+* [Need Accessibility Help](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
-#### Features
-* [Manual Testing Tools](https://github.com/dequelabs/Deque-University-for-Android/wiki/Manual-Testing-Client)
-  * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Runtime-Analysis)
-  * [Interactive Screenshots](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-XML-Traversal)
-  * Results as JSON
-* [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Testing-API)
-  * Simple Unit Test
-  * Simple UI Test
-  * Ignore Violations
-  * Custom Rules
-
-#### [Get Desktop Client](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client)
+<p align="center">
+  <a href="https://github.com/dequelabs/Deque-University-for-iOS/wiki">
+  <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="100" alt="Attest Logo">
+  <br/>
+  <strong>Attest iOS Framework</strong>
+  </a>
+</p>
