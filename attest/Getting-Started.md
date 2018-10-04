@@ -1,7 +1,9 @@
 ## Dependencies
 - Firewall that does not block agora.dequecloud.com
-# Installation Steps
-## Desktop Client
+- A laptopr supporting macOS (ask us about support for other platforms!)
+
+## 
+## Download the Desktop Client
 
 In order to use the Attest Service on your emulator/device, you first need to launch the Desktop Client from your installer. (Don't have the Desktop Client? [You can start here!](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client))
 
