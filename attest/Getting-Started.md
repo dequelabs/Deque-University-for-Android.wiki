@@ -1,4 +1,5 @@
 The easiest way to take advantage of the features of **Attest for Android** is to utilize the **Desktop Client**. It will walk you through getting connected to the **Accessibility Service** and keep you from having to interact directly with the terminal in order to access the **device**. 
+
 <p align="center">
   <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/emulator_and_desktop_client.png" width="90%" alt="Desktop client and emulator." />
 </p>
