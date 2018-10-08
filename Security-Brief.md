@@ -4,8 +4,8 @@ In both cases:
 
 * We don't ship data anywhere.
 * No external calls are required to do testing.
-* Java Library: No external calls required at all.
-* Android Service: Must connect to a validation server once per month to validate license.
+* **Java Library**: No external calls required at all.
+* **Android Service**: Must connect to a validation server once per month to validate license.
 
 ### Special Accessibility Service Considerations
 
