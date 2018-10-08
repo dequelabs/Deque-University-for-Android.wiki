@@ -8,7 +8,7 @@ Attest for Android is an **Automated Accessibility Analysis** library that can b
 
 It can also be used at **run time**, along with the **Attest for Android Desktop Client** and **Accessibility Service**, to analyze your applications at by your **QA/Accessibility Teams**. Or **Development Teams** can utilize this ability to access to advanced **accessibility debugging** information. 
 
-The **Service** can also be utilized, along with **third party automation frameworks** (EX: Calabash), to add **Accessibility Testing** to these workflows. Simply start our service in the background during your test runs and hit our **REST API** for results and parse them.
+The **Service** can also be utilized, along with **third party automation frameworks** (EX: Calabash), to add **Accessibility Testing** to these workflows. Simply start our service in the background during your test runs and parse results from our **REST API**.
 
 <p align="center">
   <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/emulator_and_desktop_client.png" width="90%" alt="Desktop client and emulator." />
