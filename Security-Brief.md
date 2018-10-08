@@ -9,4 +9,6 @@ In both cases:
 
 ### Accessibility Service Considerations
 
-The Accessibility Service allows users to use a browser like environment to facilitate manual testing and debugging. This service utilizes TCP Communication. This service gets access to screen content. The service is designed to utilize TCP Communication over USB, however, it is possible for users on local wifi to get access to this information. The simplest solution for super secure conscious individuals is to turn off WiFi on the device while the Service is on OR to use the service in an emulator on their device, in which case, only local connections are supported.
+The Accessibility Service allows users to use a browser like environment to facilitate manual testing and debugging. This service utilizes TCP Communication. This service gets access to screen content. The service is designed to utilize TCP Communication over USB, however, it is possible for users on local wifi to get access to this information. 
+
+The simplest solution for super secure conscious individuals is to turn off WiFi on the device while the Service is on OR to use the service in an emulator on their device, in which case, only local connections are supported.
