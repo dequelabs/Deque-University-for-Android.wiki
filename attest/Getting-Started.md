@@ -9,6 +9,7 @@ The easiest way to take advantage of the features of **Attest for Android** is t
 ### Dependencies
 - Firewall that does not block agora.dequecloud.com
 - A laptop supporting macOS (ask us about support for other platforms!)
+- Android 5.0+ Device/Emulator
 
 ### Step 1: Download the Desktop Client
 The easiest way to access the **Desktop Client** is from the **Mac App Store** (link coming soon). If you don't have a mac or are having trouble accessing the App Store contact a **Deque Representative**.
