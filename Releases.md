@@ -3,7 +3,7 @@ Below is a matrix of **supported Attest versions**. Any prior version is still a
 | Release | Android Versions           | Focus            |
 |---------|--------------------------|------------------|
 | [1.1](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases#11)   | 5.0+               | Developer Tools and User Experience |
-| [1.0.1](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases#10)      | 4.2 - 8.0              | Initial Release |
+| [1.0.1](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases#101)      | 4.2 - 8.0              | Initial Release |
 | [1.0](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases#10)      | 4.2 - 8.0              | Initial Release |
 
 
