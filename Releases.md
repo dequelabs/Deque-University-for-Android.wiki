@@ -16,7 +16,7 @@ The focus of this release was to increase developer support, make issues easier 
 - Getting Started without Development Experience is much easier
 - Rule enhancements and more descriptive demos in the example application
 - Color Contrast Rule
-- Replaced poorly implemented Google Espresso Rules that were not inline with WCAG
+- Replaced Google Espresso Rules with Deque Implementations that were more inline with WCAG and Deque Way
 
 ### Fixes
 
