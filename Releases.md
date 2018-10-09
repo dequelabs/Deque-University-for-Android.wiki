@@ -3,7 +3,8 @@ Below is a matrix of **supported Attest versions**. Any prior version is still a
 | Release | Android Versions           | Focus            |
 |---------|--------------------------|------------------|
 | [1.1](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases#11)   | 5.0+               | Developer Tools and User Experience |
-| [1.0](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases/_edit#10)      | 4.2 - 8.0              | Initial Release |
+| [1.0.1](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases#10)      | 4.2 - 8.0              | Initial Release |
+| [1.0](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases#10)      | 4.2 - 8.0              | Initial Release |
 
 
 ## 1.1
@@ -14,12 +15,22 @@ The focus of this release was to increase developer support, make issues easier 
 
 - Getting Started without Development Experience is much easier
 - Rule enhancements and more descriptive demos in the example application
+- Color Contrast Rule
+- Replaced poorly implemented Google Espresso Rules that we not inline with WCAG
 
 ### Fixes
 
 - Occasional crashes on Samsung Devices
 - False positives with the nested elements rule
 - Random disconnections between the Desktop Client and Device
+
+## 1.0.1
+
+A quick patch to fix a few crashes.
+
+### Fixes
+
+- Service crashes 
 
 ## 1.0
 
