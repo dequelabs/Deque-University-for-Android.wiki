@@ -4,8 +4,6 @@ The easiest way to take advantage of the features of **Attest for Android** is t
   <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/emulator_and_desktop_client.png" width="90%" alt="Desktop client and emulator." />
 </p>
 
-## Getting Started
-
 ### Dependencies
 - Firewall that does not block agora.dequecloud.com
 - A laptop supporting macOS (ask us about support for other platforms!)
