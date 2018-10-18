@@ -1,10 +1,12 @@
 Below is the obligatory competitive matrix! Seriously though, check out Attest, it's awesome. Our favorite feature is the ability to share screenshots with the Accessibility Hierarchy attached. 
 
-|                | No False Positives | Runtime Analysis | Share Hierarchy | Automated API |
-|----------------|--------------------|------------------|-----------------|---------------|
-| Attest for Android | Yes                | Yes              | Yes             | Yes           |
-| Accessibility Scanner | No        | Yes              | No              | Yes            |
-| Linting Tools  | No                 | No               | No              | No            |
+|                | Attest for Android | Google Scanner | Linting Tools |
+|----------------|--------------------|----------------|---------------|
+| 2 Week Release Cycle| Yes           | No             | No
+| No False Positives | Yes            | No             | No
+| Runtime Analysis | Yes              | Yes            | No
+| Debugging Tools | Yes               | No             | No
+| Automated API | Yes                 | Yes            | No
 
 ### No False Positives
 Deque's philosophy for ALL of its rule engines.
