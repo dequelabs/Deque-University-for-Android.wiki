@@ -1,6 +1,6 @@
 This Wiki serves as documentation for both
 
-- [Attest for Android Accessibility Suite](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
+- [[Attest for Android Accessibility Suite|Attest-for-Android-Accessibility-Suite]]
 - [Deque University for Android](https://github.com/dequelabs/Deque-University-for-Android)
 
 We will use this page to communicate updates and coming releases to either product.
