@@ -8,23 +8,21 @@ Attest for Android is an **Automated Accessibility Analysis** library that can b
 
 It can also be used at **run time**, along with the **Attest for Android Desktop Client** and **Accessibility Service**, to analyze your applications at by your **QA/Accessibility Teams**. Or **Development Teams** can utilize this ability to access to advanced **accessibility debugging** information. 
 
-The **Service** can also be utilized, along with **third party automation frameworks** (EX: Calabash), to add **Accessibility Testing** to these workflows. Simply start our service in the background during your test runs and parse results from our **REST API**.
+[[screenshots/app_store_attest_android_main.png|Attest for Android marketing Splash Screen.]]
 
-<p align="center">
-  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/emulator_and_desktop_client.png" width="90%" alt="Desktop client and emulator." />
-</p>
+The **Service** can also be utilized, along with **third party automation frameworks** (EX: Calabash), to add **Accessibility Testing** to these workflows. Simply start our service in the background during your test runs and parse results from our **REST API**.
 
 ### We're Here to Help
 
 If you have problems getting started with this project or even just a question about Mobile Accessibility, please post an issue to this repository!
 
-## Save Development Resources with Runtime Analysis
+## Save Development Time with Runtime Analysis and Debugging Tools
 
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application. Highlight any detected error uncovered by the analysis for clarity. The highlight occurs in the Screenshot on the Desktop Client, so once you do an analysis, you don't need to remain connected to your device to explore your results.
 
-<p align="center">
-  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client.png" width="90%" alt="Desktop client and emulator." />
-</p>
+[[screenshots/app_store_attest_android_talkback_screenshots.png|The Desktop client showing the Node Info Hierarchy of an Android Application.]]
+
+Items that TalkBack would want to focus get highlighted in TalkBack green. This helps Developers understand how TalkBack is interacting with their application and saves them time in turning TalkBack on and off during development. 
 
 ## Collaborate with Screenshots that Include View Information
 
@@ -34,16 +32,15 @@ Capture screenshots along with Accessibility View Hierarchy.
 - Access accessibility hierarchy as a traversable document.
 - Share these screenshots as easy as saving HTML in your Browser!
 
-<p align="center">
-  <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client_with_xml.png" width="90%" alt="Desktop client and emulator." />
-</p>
+[[screenshots/app_store_attest_android_hierarchy.png|Screenshot showing accessibility node info hierarchy of an Android Application.]]
 
 Try out a demo! 
 - Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
 - To explore the hierarchy, [INSERT LINK] open this link and resize your viewport so the image looks proportionate.
 
 ## Manage Risk by Adding Accessibility to your CD Process
-Utilize our automated testing API to get accessibility results from your UI Tests. Then within your tests you can
+Utilize our automated testing API to get accessibility results from your UI Tests. Within your tests you can
+
 - Throw Exceptions for Critical Failures.
 - Simply print out an Accessibility Report for that View.
 - Only raise failures on certain Checks or Views. 
