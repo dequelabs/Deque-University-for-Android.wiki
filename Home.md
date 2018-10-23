@@ -27,7 +27,9 @@ This repository itself is a collection of examples that show accessible and inac
 
 Other examples build up complex Design Patterns. These patterns can be difficult to get right in a maintainable way. We have done the hard work for you, including research and development with users with disabilities and accessibility subject matter experts, to ensure that our code is accessible. 
 
-Have a pattern you desperately want us to consider? [Post an Issue.](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md) Note: we take design on complicated patterns seriously, we may describe what we believe the accessible behavior is and discuss against your issue. However, the full version ending up in the repository will take time, as we do not consider an examples complete until it has been used successfully by users with disabilities.
+Have a pattern you desperately want us to consider? [Post an Issue.](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md) 
+
+Note: we take design on complicated patterns seriously, we may describe what we believe the accessible behavior is and discuss against your issue. However, the full version ending up in the repository will take time, as we do not consider an examples complete until it has been used successfully by users with disabilities.
 
 ## Analysis and Debugging Tools
 
