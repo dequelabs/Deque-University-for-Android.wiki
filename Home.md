@@ -4,11 +4,15 @@ Our Android team is comprised of **inventors** of Assistive Technologies, member
 
 ### Where do I start?
 
-This repository has a **LOT** to offer. It is the your connection to the **Native Android Accessibility** team at **Deque**. Whether you're a **large organization** seeking a partner to guide you through you your Accessibility Journey or an **individual** with a passion for accessibility we have something for you. We have outlined our offerings below but, if you remain unsure start your journey by posting a [GitHub Issue](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md) or reaching out to a [Deque Representative](https://www.deque.com/company/contact/).
+This repository has a **LOT** to offer. It is the your connection to the **Native Android Accessibility** team at **Deque**. Whether you're a **large organization** seeking a partner to guide you through you your Accessibility Journey or an **individual** with a passion for accessibility we have something for you. 
 
-## Ask Us for Android Accessibility Help
+Below is an outline of what this repo has to offer. If you remain unsure start your journey by posting a [GitHub Issue](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md) or reaching out to a [Deque Representative](https://www.deque.com/company/contact/).
 
-This open source project follows the Git Issues Templating system. If you have any questions or feedback, please use one of our templates to submit an issue. You can use these to ask us about 
+## Android Accessibility Help
+
+This open source project follows the Git Issues Templating system. If you have any questions or feedback, please use one of our templates to submit an issue. 
+
+[[screenshots/github_issue_templates.png|An image of the different types of questions you can ask.]]
 
 - Android Accessibility APIs 
 - How to implement complex widgets
@@ -18,6 +22,10 @@ This open source project follows the Git Issues Templating system. If you have a
 ANYTHING that is within the realms of Android Accessibility is fair game. If an issue template fitting your problem doesn't exist, wing it! We will figure it out and label it accordingly. **Attest Enterprise Customers** send your engagement manager a link to your Issue and our team will prioritize it accordingly.
 
 Help us build on our community of Android Accessibility Expertise! [Ask us a question](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose) or [explore answers already available](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue).
+
+## Accessibility Examples
+
+
 
 ## Coming Soon - Attest for Android 1.1
 
