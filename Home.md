@@ -22,7 +22,7 @@ If you remain unsure start by posting a [GitHub Issue](https://github.com/dequel
 This repository itself is a collection of examples that show accessible and inaccessible Android components. Some of the demos are built to demonstrate what the rules in the Attest Analysis engine looks for.
 
 <p align="center">
-  <img src="/screenshots/deque_u_demo_list.png" width="200" alt="Screenshot of the list of Deque U examples in the Deque U App.">
+  <img src="https://raw.githubusercontent.com/wiki/dequelabs/Deque-University-for-Android/screenshots/deque_u_demo_list.png" width="200" alt="Screenshot of the list of Deque U examples in the Deque U App.">
 </p>
 
 Other examples build up complex Design Patterns. These patterns can be difficult to get right in a maintainable way. We have done the hard work for you, including research and development with users with disabilities and accessibility subject matter experts, to ensure that our code is accessible. 
