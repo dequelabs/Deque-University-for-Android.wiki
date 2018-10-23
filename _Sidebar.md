@@ -15,8 +15,8 @@
   </a>
 </p>
 
-* Accessibility Help
-  * [APIs](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2a--accessibility-help---apis.md)
-  * [Design](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2b--accessibility-help---design.md)
-  * [Patterns](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md)
-  * [General](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md)
+Accessibility Help
+* [APIs](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2a--accessibility-help---apis.md)
+* [Design](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2b--accessibility-help---design.md)
+* [Patterns](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md)
+* [General](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md)
