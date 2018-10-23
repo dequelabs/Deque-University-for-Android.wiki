@@ -1,6 +1,6 @@
 **Deque Systems** is a World Leader in accessibility and **Android Accessibility** is no different. 
 
-Our Android team is comprised of inventors of Assistive Technologies, members of the **WCAG Mobile Accessibility Task Force**, industry leading mobile developers and a plethora of accessibility subject matter experts. Whether you need to speed up Accessibility Testing in your **QA Process**, add Accessibility Testing to your **CI Environment**, or simply **[ask a question](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)** about Android Accessibility... **we are here to help**.
+Our Android team is comprised of inventors of Assistive Technologies, members of the **WCAG Mobile Accessibility Task Force**, industry leading mobile developers and a plethora of accessibility subject matter experts. Whether you need to speed up Accessibility Testing in your **QA Process**, add Accessibility Testing to your **Continuous Integration** environment, or simply **[ask a question](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)** about Android Accessibility... **we are here to help**.
 
 ### Where do I start?
 
