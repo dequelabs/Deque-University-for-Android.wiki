@@ -29,7 +29,7 @@ Other examples build up complex Design Patterns. These patterns can be difficult
 
 Have a pattern you desperately want us to consider? [Post an Issue.](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md) 
 
-Note: we take design on complicated patterns seriously, we may describe what we believe the accessible behavior is and discuss against your issue. However, the full version ending up in the repository will take time, as we do not consider an examples complete until it has been used successfully by users with disabilities.
+Note: we take design on complicated patterns seriously. We will respond to your issue quickly. Maybe even describe what we believe the accessible behavior is. However, the full version ending up in the repository will take time, as we do not consider an examples complete until it has been used successfully by users with disabilities.
 
 ## Analysis and Debugging Tools
 
