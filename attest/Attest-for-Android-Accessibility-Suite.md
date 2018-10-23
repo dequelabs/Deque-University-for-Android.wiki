@@ -11,7 +11,7 @@ Attest for Android is an **Automated Accessibility Analysis** library that can b
 
 It can also be used at **run time**, along with the **Attest for Android Desktop Client** and **Accessibility Service**, to analyze your applications at by your **QA/Accessibility Teams**. Or **Development Teams** can utilize this ability to access to advanced **accessibility debugging** information. 
 
-[[screenshots/app_store_attest_android_main.png|Attest for Android marketing Splash Screen.]]
+[[../screenshots/app_store_attest_android_main.png|Attest for Android marketing Splash Screen.]]
 
 The **Service** can also be utilized, along with **third party automation frameworks** (EX: Calabash), to add **Accessibility Testing** to these workflows. Simply start our service in the background during your test runs and parse results from our **REST API**.
 
