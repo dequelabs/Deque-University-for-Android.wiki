@@ -1,10 +1,8 @@
 **Deque Systems** is a World Leader in accessibility and **Android Accessibility** is no different. 
 
-[![GitHub Issue Support](https://img.shields.io/badge/Docs-Attest%20for%20Android-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
-[![GitHub Issue Support](https://img.shields.io/badge/Support-GitHub%20Issues-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)
-[![GitHub Issue Support](https://img.shields.io/badge/a11y%20help-Android-brightgreen.svg)](#android-accessibility-help)
-
-
+[![Attest for Android Docs](https://img.shields.io/badge/attest-Docs-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
+[![Android Accessibility Help](https://img.shields.io/badge/a11y%20help-Android-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)
+[![GitHub Issue Support](https://img.shields.io/badge/deque%20u-Open%20Source%20Examples-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android)
 
 Our Android team is comprised of inventors of Assistive Technologies, members of the **WCAG Mobile Accessibility Task Force**, industry leading mobile developers and a plethora of accessibility subject matter experts. Whether you need to speed up Accessibility Testing in your **QA Process**, add Accessibility Testing to your **Continuous Integration** environment, or simply **[ask a question](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)** about Android Accessibility... **we are here to help**.
 
@@ -17,8 +15,33 @@ This repository has a lot to offer. It is your connection to the Native Android 
 * [Analysis and Debugging Tools](#analysis-and-debugging-tools)
 * [Attest for Android Documentation](attest/Attest-for-Android-Accessibility-Suite)
 
-
 If you remain unsure start by posting a [GitHub Issue](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md) or reaching out to a [Deque Representative](https://www.deque.com/company/contact/).
+
+## Deque University Examples
+
+This repository itself is a collection of examples that show accessible and inaccessible Android components. Some of the demos are built to demonstrate what the rules in the Attest Analysis engine looks for.
+
+<p align="center">
+  <img src="/screenshots/deque_u_demo_list.png" width="200" alt="Screenshot of the list of Deque U examples in the Deque U App.">
+</p>
+
+Other examples build up complex Design Patterns. These patterns can be difficult to get right in a maintainable way. We have done the hard work for you, including research and development with users with disabilities and accessibility subject matter experts, to ensure that our code is accessible. 
+
+Have a pattern you desperately want us to consider? [Post an Issue.](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md) Note: we take design on complicated patterns seriously, we may describe what we believe the accessible behavior is and discuss against your issue. However, the full version ending up in the repository will take time, as we do not consider an examples complete until it has been used successfully by users with disabilities.
+
+## Analysis and Debugging Tools
+
+Attest for Android is Deque's accessibility analysis and tool suite for the Android Platform. 
+
+[![Attest for Android Docs](https://img.shields.io/badge/attest-Docs-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
+[![GitHub Attest Issue](https://img.shields.io/badge/attest-Support-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=1--attest-support.md)
+[![GitHub Attest Issue](https://img.shields.io/badge/attest-FAQ-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
+
+The examples in this repository help document what our rules do. The wiki is also the official source for Attest for Android documentation.
+
+[[screenshots/app_store_attest_android_main.png|Attest for Android marketing Splash Screen.]]
+
+To learn more visit the [[Attest for Android Portion|Attest for Android Accessibility Suite]] of this wiki.
 
 ## Android Accessibility Help
 
@@ -32,21 +55,3 @@ This project utilizes **GitHub Issues** to allow you to **ask questions** about 
 **Anything** that is within the realms of **Android Accessibility** is fair game. If an issue template fitting your problem doesn't exist, wing it! We will figure it out and label it accordingly. **Attest Enterprise Customers** send your engagement manager a link to your Issue and our team will prioritize it accordingly.
 
 Help us build on our community of Android Accessibility Expertise! [Ask us a question](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose) or [explore answers already available](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue).
-
-## Accessible Code
-
-
-
-## Analysis and Debugging Tools
-
-Attest for Android is Deque's accessibility analysis and tool suite for the Android Platform. 
-
-[![Attest for Android Docs](https://img.shields.io/badge/Docs-Attest%20for%20Android-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
-[![GitHub Attest Issue](https://img.shields.io/badge/Support-Attest%20for%20Android-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=1--attest-support.md)
-[![GitHub Attest Issue](https://img.shields.io/badge/FAQ-Attest%20for%20Android-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
-
-The examples in this repository help document what our rules do. The wiki is also the official source for Attest for Android documentation.
-
-[[screenshots/app_store_attest_android_main.png|Attest for Android marketing Splash Screen.]]
-
-To learn more visit the [[Attest for Android Portion|Attest for Android Accessibility Suite]] of this wiki.
