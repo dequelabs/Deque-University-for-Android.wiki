@@ -4,7 +4,7 @@ Our Android team is comprised of inventors of Assistive Technologies, members of
 
 ### Where do I start?
 
-This repository has a lot to offer. It is the your connection to the Native Android Accessibility team at Deque. Whether you're a large organization seeking a partner to guide you through your Accessibility Journey or an individual with a passion for accessibility we have something for you. Below is an outline of what this repo has to offer. 
+This repository has a lot to offer. It is the your connection to the Native Android Accessibility team at Deque. Whether you're a large organization seeking a partner to guide you through your Accessibility Journey or an individual with a passion for accessibility we have something for you.
 
 * [Android Accessibility Help](#android-accessibility-help)
 * [Examples of Accessible Android Code](#accessible-code)
