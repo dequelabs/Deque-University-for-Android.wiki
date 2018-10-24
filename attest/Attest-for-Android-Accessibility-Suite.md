@@ -1,4 +1,4 @@
-Deque's Accessibility Tool Suite for the Android Mobile Development Platform.
+**Deque's** Accessibility Tool Suite for the **Android** Mobile Development Platform.
 
 [![GitHub Attest Issue](https://img.shields.io/badge/Attest-Support-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=1--attest-support.md)
 [![GitHub Attest Issue](https://img.shields.io/badge/Attest-FAQ-brightgreen.svg)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
