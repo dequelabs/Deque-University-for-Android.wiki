@@ -19,6 +19,6 @@
   <a href="https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite">
     <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="100" alt="Attest Logo"/>
     <br/>
-    <strong>Attest for Android</strong>
+    <strong>Attest for Android Documentation</strong>
   </a>
 </p>
