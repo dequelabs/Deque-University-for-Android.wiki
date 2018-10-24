@@ -7,13 +7,13 @@
   </a>
 </p>
 
-* [Deque University Examples](#deque-university-examples)
 * [Android Accessibility Help](#android-accessibility-help)
   * [Accessibility APIs](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2a--accessibility-help---apis.md)
   * [UI Design](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2b--accessibility-help---design.md)
   * [Common Patterns](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md)
   * [General Questions](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md)
 * [Accessibility Tools](#analysis-and-debugging-tools)
+* [Deque University Examples](#deque-university-examples)
 
 <p align="center">
   <a href="https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite">
