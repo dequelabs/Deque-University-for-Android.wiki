@@ -8,9 +8,6 @@
 
 * [Accessibility Rules](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Rules)
 * [Alternatives to Attest](https://github.com/dequelabs/Deque-University-for-Android/wiki/Alternatives-to-Attest)
-
-#### Documentation
-
 * [Desktop Client and Service](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client-and-Service)
   * [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Analysis)
