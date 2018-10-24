@@ -19,7 +19,7 @@ The **Service** can also be utilized, along with **third party automation framew
 
 If you have problems getting started with this project or even just a question about Mobile Accessibility, please post an issue to this repository!
 
-## Save Development Time with Runtime Analysis and Debugging Tools
+## Save Development Time with Analysis and Debugging Tools
 
 Connect your device/emulator to our Desktop Client and analyze any screen from your live application. Highlight any detected error uncovered by the analysis for clarity. The highlight occurs in the Screenshot on the Desktop Client, so once you do an analysis, you don't need to remain connected to your device to explore your results.
 
