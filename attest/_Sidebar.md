@@ -16,6 +16,8 @@
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Analysis)
   * [Save Screenshots](https://github.com/dequelabs/Deque-University-for-Android/wiki/Save-Screenshots)
   * [Browser Endpoints](https://github.com/dequelabs/Deque-University-for-Android/wiki/Browser-Endpoints)
+  * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-Android/wiki/Upgrade-to-Full-Version)
+
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Testing-API)
   * Simple Unit Test
   * Simple UI Test
