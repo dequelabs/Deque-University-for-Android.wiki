@@ -15,6 +15,7 @@ Settings > Accessibility > WorldSpace Attest
 ### Step 3: Enter your API Key 
 
 Enter your API Key in the edit box.
+
 [[screenshots/attest_service_settings.png|Screenshot of Attest settings screen.]]
 
 ### Step 4: Click Submit
