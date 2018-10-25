@@ -16,6 +16,8 @@
   * [Browser Endpoints](https://github.com/dequelabs/Deque-University-for-Android/wiki/Browser-Endpoints)
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-Android/wiki/Upgrade-to-Full-Version)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Testing-API)
+* [Releases](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases)
+
 
 <p align="center">
   <a href="https://github.com/dequelabs/Deque-University-for-Android/wiki">
