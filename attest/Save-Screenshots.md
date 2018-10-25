@@ -7,6 +7,8 @@ Saving a screenshot is as easy as saving a webpage in your browser.
 * Open your web browser and visit [this link](http://localhost:48485/api/screenshot.html).
 * Utilize your browsers ability to save HTML Pages!
 
+Note: When you take screenshots in your browser, it is best to **enable devtools** and then utilize your browser's ability to emulate mobile device sizies!
+
 <p align="center">
   <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client_with_xml.png" width="90%" alt="Desktop client and emulator." />
 </p>
