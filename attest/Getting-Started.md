@@ -10,7 +10,8 @@ The easiest way to take advantage of the features of **Attest for Android** is t
 - Android 5.0+ Device/Emulator
 
 ### Step 1: Download the Desktop Client
-The easiest way to access the **Desktop Client** is from the **Mac App Store** (link coming soon). If you don't have a mac or are having trouble accessing the App Store contact a **Deque Representative**.
+
+The easiest way to access the **Desktop Client** is from the [**Mac App Store**](https://itunes.apple.com/us/app/attest-for-android/id1434644002?ls=1&mt=12). If you don't have a mac or are having trouble accessing the App Store contact a **Deque Representative**.
 
 ### Step 2: Connect Your Device via USB
 **Connect your device** via USB to your computer. **Enable USB Debugging** on your device. An alert will pop up asking for permission to connect. You will need to reapply this permission each time you restart the client.
