@@ -1,4 +1,9 @@
-When taking an analysis of your device's screen we create a hierarchy of the XML used by Android and append it with useful accessibility information accessible and exportable via web browser.
+When taking an analysis of your device's screen we create a hierarchy of the XML used by Android and append it with useful accessibility information accessible and exportable via web browser. Saving a screenshot is as easy as saving a webpage in your browser.
+
+* First ensure your device is connected to the Desktop Client.
+* Perform an analysis on the screen capture you want.
+* Open your web browser and visit [this link](http://localhost:48485/api/screenshot.html).
+* Utilize your browsers ability to save HTML Pages!
 
 <p align="center">
   <img src="/dequelabs/Deque-University-for-Android/wiki/screenshots/desktop_client_with_xml.png" width="90%" alt="Desktop client and emulator." />
@@ -6,12 +11,7 @@ When taking an analysis of your device's screen we create a hierarchy of the XML
 
 ### How To Save Screenshots
 
-Saving a screenshot is as easy as saving a webpage in your browser.
 
-* First ensure your device is connected to the Desktop Client.
-* Perform an analysis on the screen capture you want.
-* Open your web browser and visit [this link](http://localhost:48485/api/screenshot.html).
-* Utilize your browsers ability to save HTML Pages!
 
 ### Stop Writing Endless Reproduction Steps in Bug Reports
 
