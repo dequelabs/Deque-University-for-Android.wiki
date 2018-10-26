@@ -38,10 +38,6 @@ Capture screenshots along with Accessibility View Hierarchy.
 
 [[screenshots/app_store_attest_android_hierarchy.png|Screenshot showing accessibility node info hierarchy of an Android Application.]]
 
-Try out a demo! 
-- Open your developer tools (Cmd + Option + I) after opening the link in the next bullet point.
-- To explore the hierarchy, [INSERT LINK] open this link and resize your viewport so the image looks proportionate.
-
 ## Manage Risk by Adding Accessibility to your CD Process
 Utilize our automated testing API to get accessibility results from your UI Tests. Within your tests you can
 
