@@ -10,7 +10,7 @@ Attest for Android is an **Automated Accessibility Analysis** library that can b
   <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-Android/docs/docs/images/code_example_simple_test.png" width="600" alt="Screenshot of an example Code test.">
 </p>
 
-It can also be used at **run time**, along with the **Attest for Android Desktop Client** and **Accessibility Service**, to analyze your applications at by your **QA/Accessibility Teams**. Or **Development Teams** can utilize this ability to access to advanced **accessibility debugging** information. 
+It can also be used by your your **QA/Accessibility Teams** to analyze your application at **run time**, along with the **Attest for Android Desktop Client** and **Accessibility Service**. **Development Teams** can also utilize this ability to access advanced **accessibility debugging** information. 
 
 [[screenshots/app_store_attest_android_main.png|Attest for Android marketing Splash Screen.]]
 
