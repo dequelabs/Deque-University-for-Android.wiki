@@ -1,6 +1,6 @@
 **Deque Systems** is a World Leader in accessibility and **Android Accessibility** is no different. 
 
-[![Attest for Android Docs](https://img.shields.io/badge/attest-Docs-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
+[![Attest for Android Docs](https://img.shields.io/badge/attest-Documentation-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 [![Android Accessibility Help](https://img.shields.io/badge/deque%20u-Android%20A11y%20Help-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)
 [![GitHub Issue Support](https://img.shields.io/badge/deque%20u-Open%20Source%20Examples-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android)
 
