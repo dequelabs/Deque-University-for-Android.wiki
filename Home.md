@@ -1,6 +1,6 @@
 **Deque Systems** is a World Leader in accessibility and **Android Accessibility** is no different. 
 
-[![mac OS Download](https://img.shields.io/badge/attest-mac%20OS%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
+[![mac OS Download](https://img.shields.io/badge/attest-macOS%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 [![Attest for Android Docs](https://img.shields.io/badge/attest-Documentation-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 [![Android Accessibility Help](https://img.shields.io/badge/deque%20u-Android%20A11y%20Help-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)
 [![GitHub Issue Support](https://img.shields.io/badge/deque%20u-Open%20Source%20Examples-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android)
@@ -20,7 +20,7 @@ This repository has a lot to offer. It is your connection to the Native Android 
 If you remain unsure reach out to us [here on GitHub](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md) or contact a [Deque Representative](https://www.deque.com/company/contact/).
 
 ## Attest for Android Trial
-[![Attest App Store Download](https://img.shields.io/badge/attest-App%20Store%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
+[![mac OS Download](https://img.shields.io/badge/attest-macOS%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 [![Attest for Android Docs](https://img.shields.io/badge/attest-Documentation-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 
 Attest for Android is available to try for free on the App Store. Download it to get started and try the various developer tools as well as Free color contrast analysis.
