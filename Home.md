@@ -11,7 +11,7 @@ Our Android team is comprised of inventors of Assistive Technologies, members of
 
 This repository has a lot to offer. It is your connection to the Native Android Accessibility team at Deque. Whether you're a large organization seeking a partner to guide you through your Accessibility Journey or an individual with a passion for accessibility we have something for you.
 
-* [Attest for Android Free Trial](#attest-for-android#trial)
+* [Attest for Android Free Trial](#attest-for-android-trial)
 * [Android Accessibility Help](#android-accessibility-help)
 * [Deque University Examples](#deque-university-examples)
 * [Analysis and Debugging Tools](#analysis-and-debugging-tools)
