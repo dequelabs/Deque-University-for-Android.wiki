@@ -1,10 +1,13 @@
 **Deque Systems** is a World Leader in accessibility and **Android Accessibility** is no different. 
 
+[![Attest App Store Download](https://img.shields.io/badge/attest-App%20Store%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 [![Attest for Android Docs](https://img.shields.io/badge/attest-Documentation-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 [![Android Accessibility Help](https://img.shields.io/badge/deque%20u-Android%20A11y%20Help-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)
 [![GitHub Issue Support](https://img.shields.io/badge/deque%20u-Open%20Source%20Examples-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android)
 
 Our Android team is comprised of inventors of Assistive Technologies, members of the **WCAG Mobile Accessibility Task Force**, industry leading mobile developers and a plethora of accessibility subject matter experts. Whether you need to speed up Accessibility Testing in your **QA Process**, add Accessibility Testing to your **Continuous Integration** environment, or simply **[ask a question](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)** about Android Accessibility... **we are here to help**.
+
+[Try Attest for Android free on the Mac App Store.](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 
 ### Where do I start?
 
