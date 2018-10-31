@@ -21,7 +21,7 @@ If you remain unsure reach out to us [here on GitHub](https://github.com/dequela
 
 ## Attest for Android Trial
 [![Attest App Store Download](https://img.shields.io/badge/attest-App%20Store%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
-
+[![Attest for Android Docs](https://img.shields.io/badge/attest-Documentation-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 
 Attest for Android is available to try for free on the App Store. Download it to get started and try the various developer tools as well as Free color contrast analysis.
 
