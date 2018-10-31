@@ -7,18 +7,25 @@
 
 Our Android team is comprised of inventors of Assistive Technologies, members of the **WCAG Mobile Accessibility Task Force**, industry leading mobile developers and a plethora of accessibility subject matter experts. Whether you need to speed up Accessibility Testing in your **QA Process**, add Accessibility Testing to your **Continuous Integration** environment, or simply **[ask a question](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)** about Android Accessibility... **we are here to help**.
 
-Try Attest for Android free on the [Mac App Store.](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
-
 ### Where do I start?
 
 This repository has a lot to offer. It is your connection to the Native Android Accessibility team at Deque. Whether you're a large organization seeking a partner to guide you through your Accessibility Journey or an individual with a passion for accessibility we have something for you.
 
+* [Attest for Android Free Trial](#attest-for-android#trial)
 * [Android Accessibility Help](#android-accessibility-help)
 * [Deque University Examples](#deque-university-examples)
 * [Analysis and Debugging Tools](#analysis-and-debugging-tools)
 * [Attest for Android Documentation](Attest-for-Android-Accessibility-Suite)
 
 If you remain unsure reach out to us [here on GitHub](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md) or contact a [Deque Representative](https://www.deque.com/company/contact/).
+
+## Attest for Android Trial
+[![Attest App Store Download](https://img.shields.io/badge/attest-App%20Store%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
+
+
+Attest for Android is available to try for free on the App Store. Download it to get started and try the various developer tools as well as Free color contrast analysis.
+
+Try Attest for Android free on the [Mac App Store.](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 
 ## Android Accessibility Help
 
