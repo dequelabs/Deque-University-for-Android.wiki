@@ -33,10 +33,7 @@ Try Attest for Android free on the [Mac App Store.](https://itunes.apple.com/us/
 
 This project utilizes **GitHub Issues** to allow you to **ask questions** about Android Accessibility. If it doesn't fit under one of the prescribed categories use **General**. 
 
-[![Android API Help](https://img.shields.io/badge/deque%20u-APIs-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2a--accessibility-help---apis.md)
-[![Android Design Help](https://img.shields.io/badge/deque%20u-Design-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2b--accessibility-help---design.md)
-[![Android Patterns Help](https://img.shields.io/badge/deque%20u-Patterns-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2c--accessibility-help---patterns.md)
-[![Android General Help](https://img.shields.io/badge/deque%20u-General-brightgreen.svg?colorA=8EDD65&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md)
+[![Accessibility Help with GitHub Issues](https://img.shields.io/badge/GitHub%20Issues-Accessibility%20Help-green.svg?logo=GitHub&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 
 **Anything** that is within the realms of **Android Accessibility** is fair game. If an issue template fitting your problem doesn't exist, wing it! We will figure it out and label it accordingly. **Attest Enterprise Customers** send your engagement manager a link to your Issue and our team will prioritize it accordingly.
 
