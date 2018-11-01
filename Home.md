@@ -43,11 +43,7 @@ Help us build on our community of Android Accessibility Expertise! [Ask us a que
 
 Attest for Android is Deque's accessibility analysis and tool suite for the Android Platform. 
 
-[![Attest for Android App Store Listing](https://img.shields.io/badge/attest-App%20Store-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?ls=1&mt=12)
-[![Attest for Android Docs](https://img.shields.io/badge/attest-Docs-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
-[![GitHub Attest Issue](https://img.shields.io/badge/attest-Support-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=1--attest-support.md)
-[![GitHub Attest Issue](https://img.shields.io/badge/attest-FAQ-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
-
+[![mac OS Download](https://img.shields.io/badge/App%20Store-Download%20Attest-green.svg?logo=apple&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 
 The examples in this repository help document what our rules do. The wiki is also the official source for Attest for Android documentation.
 
