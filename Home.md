@@ -12,7 +12,7 @@ This repository has a lot to offer. It is your connection to the Native Android 
 * [Android Accessibility Help](#android-accessibility-help)
 * [Deque University Examples](#deque-university-examples)
 * [Analysis and Debugging Tools](#analysis-and-debugging-tools)
-* [Attest for Android Documentation](Attest-for-Android-Accessibility-Suite)
+* [Attest for Android Customers](Attest-for-Android-Accessibility-Suite)
 
 If you remain unsure reach out to us [here on GitHub](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md) or contact a [Deque Representative](https://www.deque.com/company/contact/).
 
