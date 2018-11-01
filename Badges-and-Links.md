@@ -1,3 +1,4 @@
+A collection of badges and important links.
 
 ### Mac App Store Download
 
