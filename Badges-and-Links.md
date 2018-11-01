@@ -26,5 +26,5 @@ https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&
 
 https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose
 
-[![Accessibility Help with GitHub Issues](https://img.shields.io/badge/GitHub%20Issues-Accessibility%20Help-green.svg?logo=GitHub&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
+[![Accessibility Help with GitHub Issues](https://img.shields.io/badge/GitHub%20Issues-Accessibility%20Help-green.svg?logo=GitHub&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose)
 
