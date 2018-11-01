@@ -1,8 +1,7 @@
 **Deque's** Accessibility Tool Suite for the **Android** Mobile Development Platform.
 
-[![Attest for Android App Store Listing](https://img.shields.io/badge/attest-App%20Store%20Download-brightgreen.svg?colorA=0077C8&colorB=000000)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?ls=1&mt=12)
-[![GitHub Attest Issue](https://img.shields.io/badge/Attest-Support-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=1--attest-support.md)
-[![GitHub Attest Issue](https://img.shields.io/badge/Attest-FAQ-brightgreen.svg?colorA=0077C8&colorB=000000)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
+[![mac OS Download](https://img.shields.io/badge/App%20Store-Download%20Attest-green.svg?logo=apple&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
+[![Attest GitHub Support](https://img.shields.io/badge/Issues-Attest%20Support-green.svg?logo=GitHub&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
 
 Attest for Android is an **Automated Accessibility Analysis** library that can be integrated by your Development Team to support accessibility as a foundation of your **Development Processes**.
 
