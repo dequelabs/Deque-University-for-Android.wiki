@@ -24,6 +24,9 @@ https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&
 
 [![Attest GitHub FAQ](https://img.shields.io/badge/Issues-Attest%20FAQ-green.svg?logo=GitHub&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
 
+[![Attest GitHub Support](https://img.shields.io/badge/Issues-Attest%20Support-green.svg?logo=GitHub&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://github.com/dequelabs/Deque-University-for-Android/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AAttest+)
+
+
 ### Accessibility Help
 
 https://github.com/dequelabs/Deque-University-for-Android/issues/new/choose
