@@ -17,7 +17,7 @@ This repository has a lot to offer. It is your connection to the Native Android 
 
 If you remain unsure reach out to us [here on GitHub](https://github.com/dequelabs/Deque-University-for-Android/issues/new?template=2d--accessibility-help---general.md) or contact a [Deque Representative](https://www.deque.com/company/contact/).
 
-## Attest for Android Trial
+## Attest for Android
 [![mac OS Download](https://img.shields.io/badge/App%20Store-Download%20Attest-green.svg?logo=apple&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://itunes.apple.com/us/app/attest-for-android/id1434644002?mt=12)
 [![Attest Documentation](https://img.shields.io/badge/Wiki-Attest%20Documentation-green.svg?logo=GitHub&logoColor=ffffff&longCache=true&colorA=0077C8&colorB=000000&style=for-the-badge)](https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite)
 
