@@ -12,13 +12,7 @@
 * [Deque University Examples](#deque-university-examples)
 
 <br/>
-<p align="center">
-  <a href = "https://github.com/dequelabs/Deque-University-for-Android/wiki/Attest-for-Android-Accessibility-Suite">
-   <img src="https://rawgit.com/dequelabs/Worldspace-for-iOS/master/AttestiOSApp/Media.xcassets/AppIcon.appiconset/AppIcon_114.png" width="80" alt="Attest Logo">
-   <br/>
-   <strong>Attest for Android</strong>
-  </a>
-</p>
+[[screenshots/attest_logo.png|Attest for Android Logo.]]
 
 * [Accessibility Rules](Accessibility-Rules)
 * [Alternatives to Attest](Alternatives-to-Attest)
