@@ -1,26 +1,10 @@
-<br/>
-<p align="center">
-  <a href="https://github.com/dequelabs/Deque-University-for-Android">
-    <img src="https://cdn.rawgit.com/dequelabs/Deque-University-for-iOS/445215d7179f10f3a92cb9dd45919ee88aa6c23a/DequeU/Supporting%20Files/Images.xcassets/AppIcon.appiconset/DequeU_app_icon_152px.png" width="80" alt="Attest Logo"/>
-    <br/>
-    <strong>Deque University for Android</strong>
-  </a>
-</p>
-
-* [Android Accessibility Help](#android-accessibility-help)
-* [Accessibility Tools](#analysis-and-debugging-tools)
-* [Deque University Examples](#deque-university-examples)
-
-<br/>
-[[screenshots/attest_logo.png|Attest for Android Logo.]]
-
-* [Accessibility Rules](Accessibility-Rules)
-* [Alternatives to Attest](Alternatives-to-Attest)
-* [Desktop Client and Service](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client-and-Service)
+* [Attest Desktop App](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client-and-Service)
   * [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Analysis)
   * [Save Screenshots](https://github.com/dequelabs/Deque-University-for-Android/wiki/Save-Screenshots)
   * [Browser Endpoints](https://github.com/dequelabs/Deque-University-for-Android/wiki/Browser-Endpoints)
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-Android/wiki/Upgrade-to-Full-Version)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Testing-API)
+* [Accessibility Rules](Accessibility-Rules)
+* [Alternatives to Attest](Alternatives-to-Attest)
 * [Release Notes](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases)
