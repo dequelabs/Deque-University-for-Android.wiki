@@ -1,6 +1,6 @@
 [[screenshots/attest_logo.png|Attest for Android Logo.]]
 
-* [Home](Home)
+* [Wiki Home](Home)
 * [Attest Desktop App](https://github.com/dequelabs/Deque-University-for-Android/wiki/Desktop-Client-and-Service)
   * [Getting Started](https://github.com/dequelabs/Deque-University-for-Android/wiki/Getting-Started)
   * [Accessibility Analysis](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Analysis)
