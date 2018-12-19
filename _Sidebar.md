@@ -9,5 +9,4 @@
   * [Upgrade to Full Version](https://github.com/dequelabs/Deque-University-for-Android/wiki/Upgrade-to-Full-Version)
 * [Accessibility Testing API](https://github.com/dequelabs/Deque-University-for-Android/wiki/Accessibility-Testing-API)
 * [Accessibility Rules](Accessibility-Rules)
-* [Alternatives to Attest](Alternatives-to-Attest)
 * [Release Notes](https://github.com/dequelabs/Deque-University-for-Android/wiki/Releases)
