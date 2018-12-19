@@ -3,11 +3,15 @@ Below is the obligatory competitive matrix! Seriously though, check out Attest, 
 |                | Attest for Android | Google Scanner | Linting Tools |
 |----------------|--------------------|----------------|---------------|
 | 2 Week Release Cycle| Yes           | No             | No
+| WCAG Conformance | Yes            | No             | No
 | No False Positives | Yes            | No             | No
 | Runtime Analysis | Yes              | Yes            | No
 | Debugging Tools | Yes               | No             | No
 | Automated API | Yes                 | Yes            | No
 | Secure | Yes                 | No            | Yes
+### WCAG Conformance
+Deque's rules are motivated by **WCAG Conformance** and rules that are not violations are noted as **Best Practices** or **Platform** violations.
+
 ### No False Positives
 Deque's philosophy for ALL of its rule engines.
 
