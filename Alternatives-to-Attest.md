@@ -7,7 +7,7 @@ Below is the obligatory competitive matrix! Seriously though, check out Attest, 
 | Runtime Analysis | Yes              | Yes            | No
 | Debugging Tools | Yes               | No             | No
 | Automated API | Yes                 | Yes            | No
-
+| Secure | Yes                 | No            | Yes
 ### No False Positives
 Deque's philosophy for ALL of its rule engines.
 
@@ -19,5 +19,8 @@ Share screenshots with Advanced Debugging information as easy as sharing a text 
 
 ### Automated API
 Run our rules in your Continuous Integration and Continuous Deployment environments. Ensure EVERY build ships with a baseline level of Accessibility.
+
+### Security
+Attest utilizes a secondary client for accessing reporting information, while Google's Accessibility Scanner stores reports in on device storage. For services that get access to on screen content and save screenshots this is a security vulnerability some cannot accept.
 
 
